@@ -41,5 +41,8 @@
 1. JPA<br>
 1. JWT
 
+* ### Plugins:<br>
+1. CheckStyleID with Google style docs<br>
+
 * ### Database:<br>
 1. Postgres
