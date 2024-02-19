@@ -15,6 +15,10 @@
 1. Axios<br>
 1. React router-DOM<br>
 
+* ### Plugins:<br>
+1. Prettier<br>
+1. ESlint
+
 ***
 
 ## Back-End
