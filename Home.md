@@ -16,7 +16,7 @@ We are building a task distribution and tracking app for an imaginary lab.
 
 * A pop-up window with the tasks details when clicked from the calendar. 
 
-* A system admin role which allows you to edit, add and remove employees.
+* A system admin role which allows you to edit, add, remove employees and create and assign global tasks. 
 
 ***
 
