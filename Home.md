@@ -21,4 +21,6 @@ We are building a task distribution and tracking app for an imaginary lab.
 ### Could haves:
 * Adding a comment section to the task pop-up for employees to leave feedback or remarks.
 
+* Graphical interface to track task completion rates per department, person, task, etc.
+
 
