@@ -16,11 +16,15 @@ We are building a task distribution and tracking app for an imaginary lab.
 
 * A pop-up window with the tasks details when clicked from the calendar. 
 
+* A system admin role which allows you to edit, add and remove employees.
+
 ***
 
 ### Could haves:
 * Adding a comment section to the task pop-up for employees to leave feedback or remarks.
 
 * Graphical interface to track task completion rates per department, person, task, etc.
+
+* Editing history per task.
 
 
