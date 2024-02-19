@@ -16,3 +16,9 @@ We are building a task distribution and tracking app for an imaginary lab.
 
 * A pop-up window with the tasks details when clicked from the calendar. 
 
+***
+
+### Could haves:
+* Adding a comment section to the task pop-up for people to leave feedback or remarks.
+
+
