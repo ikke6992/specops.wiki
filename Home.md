@@ -1,0 +1,18 @@
+# Project Specifications:
+We are building a task distribution and tracking app for an imaginary lab. 
+
+### Must haves:
+* Application has an overview of all tasks that can be searched through and filtered. 
+
+* Tasks can be edited, added and removed from this overview by administrators and department managers. 
+
+* Tasks can be given a deadline and be automatically repeat after set intervals.
+
+* After performing a task, the employee that performed it can mark it as complete.
+
+* Tasks can be assigned to specific departments.
+
+* A main calendar page where employees can view current and upcoming tasks relevant to them. 
+
+* A pop-up window with the tasks details when clicked from the calendar. 
+
