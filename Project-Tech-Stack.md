@@ -1,41 +1,41 @@
 ## Front-End
-### * Editor:<br>
+* ### Editor:<br>
 Visual Studio Code
 
-### * Language:<br>
+* ### Language:<br>
 TypeScript<br>
 HTML<br>
 CSS
 
-### * Libraries & Frameworks:<br>
+* ### Libraries & Frameworks:<br>
 React<br>
 Tailwind
 
-### * Dependencies:<br>
+* ### Dependencies:<br>
 Axios<br>
 React router-DOM<br>
 
 ***
 
 ## Back-End
-### * Editor:<br>
+* ### Editor:<br>
 IntelliJ Community Edition
 
-### * Language:<br>
+* ### Language:<br>
 Java 21<br>
 
-### * Build tool:<br>
+* ### Build tool:<br>
 Grade - Kotlin
 
-### * Libraries & Frameworks:<br>
+* ### Libraries & Frameworks:<br>
 Spring Boot<br>
 
-### * Dependencies:<br>
+* ### Dependencies:<br>
 Spring Web<br>
 Spring Security<br>
 Lombok<br>
 JPA<br>
 JWT<br>
 
-### * Database:<br>
+* ### Database:<br>
 Postgres
