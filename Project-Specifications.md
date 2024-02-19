@@ -1,5 +1,5 @@
-# Project Specifications:
-We are building a task distribution and tracking app for an imaginary lab. 
+# Welcome
+For our final group assignment at ITVitae we are building a task distribution and tracking app for an imaginary lab. Below are the features we need and would like to see to bring this to a reality. 
 
 ### Must haves:
 * Application has an overview of all tasks that can be searched through and filtered. 
