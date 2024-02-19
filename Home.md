@@ -19,6 +19,6 @@ We are building a task distribution and tracking app for an imaginary lab.
 ***
 
 ### Could haves:
-* Adding a comment section to the task pop-up for people to leave feedback or remarks.
+* Adding a comment section to the task pop-up for employees to leave feedback or remarks.
 
 
