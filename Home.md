@@ -1,3 +1,3 @@
 Welcome to the specops wiki!
 
-[Link Text](full-URL-of-wiki-page)
+[Link Text](https://github.com/ikke6992/specops/wiki/Project-Architecture)
