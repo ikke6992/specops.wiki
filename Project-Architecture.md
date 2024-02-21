@@ -9,7 +9,7 @@ Tasks are described using a name and categories. Tasks are assigned to a departm
 A task is repeated within a certain interval, and must be completed within a certain timeframe.
 These properties are stored using the deadline, timeframe and interval rows.
 Finally, a task has a status. This status informs about the schedule status (pending, planned, overdue).
-In task records, created after completion, the status informs about completion status (on time, too late).
+In task records, created after completion, the status informs about completion status (completed, late).
 
 ## Users
 Users are authenticated using an username and password. Users are assigned a role, employee or supervisor.
