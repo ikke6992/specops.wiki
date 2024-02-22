@@ -1,5 +1,5 @@
 # Database design
-![](https://github.com/ikke6992/specops/blob/28-database-design-sketch-%2B-diagram/design/database-design/database-design.JPG)
+![](https://github.com/ikke6992/specops/blob/main/design/database-design/database-design.JPG)
 
 This diagram presents our database design. At the center of our system are tasks. The task system is used by users (employees and supervisors).
 There are also other entities: status, category, department and user roles.
