@@ -19,7 +19,7 @@ Roles: Peter presenting, Tuyan writing down notes and answers, Thomas support<br
 6. Does there need to be a history or dashboard for task history?<br>
    _There needs to be a log of tasks that includes who completed the task, when they did it, and if it was on time or not._<br><br>
 7. Does there have to be 3rd party integration (like e-mail).<br>
-    _It would be nice if automatic e-mails could be send with reminders for tasks that have to be completed soon, also being able to export data to excel format would be a nice addition._<br><br>
+    _It would be nice if automatic e-mails could be sent out with reminders for tasks that have to be completed soon, also being able to export data to excel format would be a nice addition._<br><br>
 8. What will the software mainly be running on?<br>
     _The software will mostly be used on PC, however having good mobile support is important._<br><br>
 
