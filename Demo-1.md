@@ -14,25 +14,23 @@ Overige vragen<br>
 
 ### Vragen:<br>
 1. Toewijzen van taken: aan afdeling, werknemer of rol? Of combinatie<br>
-   _Taken worden toegewezen aan rollen binnen een afdeling._<br>
+   _Taken worden toegewezen aan rollen binnen een afdeling._<br><br>
 2. Kunnen werknemers zichzelf een taak toewijzen?<br>
-   _Nee werknemers kunnen zichzelf geen taak toewijzen, alleen afvinken._<br>
+   _Nee werknemers kunnen zichzelf geen taak toewijzen, alleen afvinken._<br><br>
 3. Verwijderen, inactief maken van taken?<br>
-   _Taken worden niet verwijdert, maar kunnen wel op inactief gezet worden._<br>
+   _Taken worden niet verwijdert, maar kunnen wel op inactief gezet worden._<br><br>
 4. Hoe groot is het project? Hoeveel werknemers? Hoeveel taken?<br>
-   _Er zijn ongeveer 25 werknemers en een maximaal aantal taken van 100._<br>
+   _Er zijn ongeveer 25 werknemers en een maximaal aantal taken van 100._<br><br>
 6. Welke filters & zoeksystemen willen we?<br>
-   _Er moet minimaal gefiltered kunnen worden op afdeling. Ook zou het fijn zijn als er gesorteerd word op kortste tijd voor taken eerst._<br>
+   _Er moet minimaal gefiltered kunnen worden op afdeling. Ook zou het fijn zijn als er gesorteerd word op kortste tijd voor taken eerst._<br><br>
 7. Historie log? Dashboard? <br>
-   _Er moet een historie van taken komen waar je kan zien of ze optijd gedaan zijn, wanneer ze afgevinkt zijn en door wie de taak gedaan is._<br>
+   _Er moet een historie van taken komen waar je kan zien of ze optijd gedaan zijn, wanneer ze afgevinkt zijn en door wie de taak gedaan is._<br><br>
 10. Taken overschrijven? <br>
-11. _Welke taken ziet werknemer? Kan je afdeling taken zien?_<br>
+11. _Welke taken ziet werknemer? Kan je afdeling taken zien?_<br><br>
 12. Integratie (google calendar, bedrijf organisatie)<br>
-    _Mogelijk zou het automatisch sturen van e-mails als reminder voor de taak fijn zijn, ook exporteren van data naar Excel._<br>
+    _Mogelijk zou het automatisch sturen van e-mails als reminder voor de taak fijn zijn, ook exporteren van data naar Excel._<br><br>
 15. Waar wordt de software mee gebruikt? Computers, telefoons of tablets?<br>
-    _Voornamelijk door computers en af en toe een mobiele telefoon voor het afvinken en checken van taken._<br>
-
-
+    _Voornamelijk door computers en af en toe een mobiele telefoon voor het afvinken en checken van taken._<br><br>
 
 ### Notities
 Notulist: Tuyan
