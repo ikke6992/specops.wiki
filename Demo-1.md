@@ -23,29 +23,29 @@ Roles: Peter presenting, Tuyan writing down notes and answers, Thomas support<br
 8. What will the software mainly be running on?<br>
     _The software will mostly be used on PC, however having good mobile support is important._<br><br>
 
-### Notities
-Notulist: Tuyan
+### Notes
+Notet: Tuyan
 
--Volledig lab overzicht erg belangrijk! Waar je makkelijk kan zien welke taken uitgevoerd zijn. En welke taken nog gaan komen.
+-Full lab overview is very important! You need to easily be able to see what tasks have been completed and what tasks are still coming.
 
--Logje wanneer taken zijn gedaan. Inclusief welke te laat zijn. (Taak verleden)
+-Log with what tasks have been done. Including tasks that are late.
 
--Mogelijk reminders per e-mail voor taken naar werknemer die op te taak staat.
+-Possibly add automatic e-mail functionality for reminders when tasks are almost reaching their deadline.
 
--Mogelijk een Excel export.
+-Possible Excel exports.
 
--Mogelijk om taken inactief te maken. (soft-delete)
+-Possible to set tasks to inactive.
 
-Taken worden gegeven aan rollen binnen een afdeling.
+-Tasks are assigned to roles within departments.
 
-Interval start NADAT de taak gedaan is. (Afvinkt)
+-Interval starts AFTER the task has been marked as complete.
 
-Analisten mogen zien wat er nu bezig is en wat er aan komt
+-Analysts can see what tasks they have to do and what tasks are coming up for them.
 
-Task manager heeft goede mobiele support nodig.
+-App needs decent mobile support.
 
-User rollen:
-Analist
+User roles:
+Analyst
 Team manager
 Manager
 
