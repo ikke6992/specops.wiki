@@ -1,36 +1,27 @@
-Ontwikkelaars: Thomas, Tuyan, Peter<br>
+Developers: Thomas, Tuyan, Peter<br>
 Product owners: Katja, Gert-Jan<br>
-Docenten: Wubbo, Koen<br>
-Duur: 15 minuten<br>
-Doel: presenteren + vragen behandelen<br>
-Rollen: Peter presenteren, Tuyan notities maken, Thomas support<br>
+Teachers: Wubbo, Koen<br>
+Duration: 15 minutes<br>
+Goal: To present and gather information<br>
+Roles: Peter presenting, Tuyan writing down notes and answers, Thomas support<br>
 
-### Volgorde:<br>
-Voorstellen<br>
-Wubbo ook scheikundige/biologische achtergrond<br>
-Demo presenteren<br>
-Vragen over project<br>
-Overige vragen<br>
-
-### Vragen:<br>
-1. Toewijzen van taken: aan afdeling, werknemer of rol? Of combinatie<br>
-   _Taken worden toegewezen aan rollen binnen een afdeling._<br><br>
-2. Kunnen werknemers zichzelf een taak toewijzen?<br>
-   _Nee werknemers kunnen zichzelf geen taak toewijzen, alleen afvinken._<br><br>
-3. Verwijderen, inactief maken van taken?<br>
-   _Taken worden niet verwijdert, maar kunnen wel op inactief gezet worden._<br><br>
-4. Hoe groot is het project? Hoeveel werknemers? Hoeveel taken?<br>
-   _Er zijn ongeveer 25 werknemers en een maximaal aantal taken van 100._<br><br>
-6. Welke filters & zoeksystemen willen we?<br>
-   _Er moet minimaal gefiltered kunnen worden op afdeling. Ook zou het fijn zijn als er gesorteerd word op kortste tijd voor taken eerst._<br><br>
-7. Historie log? Dashboard? <br>
-   _Er moet een historie van taken komen waar je kan zien of ze optijd gedaan zijn, wanneer ze afgevinkt zijn en door wie de taak gedaan is._<br><br>
-10. Taken overschrijven? <br>
-11. _Welke taken ziet werknemer? Kan je afdeling taken zien?_<br><br>
-12. Integratie (google calendar, bedrijf organisatie)<br>
-    _Mogelijk zou het automatisch sturen van e-mails als reminder voor de taak fijn zijn, ook exporteren van data naar Excel._<br><br>
-15. Waar wordt de software mee gebruikt? Computers, telefoons of tablets?<br>
-    _Voornamelijk door computers en af en toe een mobiele telefoon voor het afvinken en checken van taken._<br><br>
+### Questions:<br>
+1. Who or what are tasks assigned to?<br>
+   _Tasks are assigned to roles within departments._<br><br>
+2. Can employees self-assign tasks?<br>
+   _No, employees can only check off tasks they have completed._<br><br>
+3. Should it be possible to hard-delete tasks?<br>
+   _Tasks will not be deleted, they can however be placed on inactive (soft-delete)._<br><br>
+4. How large are the volumes the software needs to function for?<br>
+   _There are about twenty-five employees and up to a hundred tasks at any given time._<br><br>
+5. What filters and search option would you like to see?<br>
+   _There needs to be a department filter. We would also like being able to filter by task type and sort by time remaining for the task to be completed._<br><br>
+6. Does there need to be a history or dashboard for task history?<br>
+   _There needs to be a log of tasks that includes who completed the task, when they did it, and if it was on time or not._<br><br>
+7. Does there have to be 3rd party integration (like e-mail).<br>
+    _It would be nice if automatic e-mails could be send with reminders for tasks that have to be completed soon, also being able to export data to excel format would be a nice addition._<br><br>
+8. What will the software mainly be running on?<br>
+    _The software will mostly be used on PC, however having good mobile support is important._<br><br>
 
 ### Notities
 Notulist: Tuyan
