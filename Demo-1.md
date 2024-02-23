@@ -24,7 +24,7 @@ Roles: Peter presenting, Tuyan writing down notes and answers, Thomas support<br
     _The software will mostly be used on PC, however having good mobile support is important._<br><br>
 
 ### Notes
-Notet: Tuyan
+Note taker: Tuyan
 
 -Full lab overview is very important! You need to easily be able to see what tasks have been completed and what tasks are still coming.
 
