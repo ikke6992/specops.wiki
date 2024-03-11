@@ -1,5 +1,4 @@
-# Demo 2
-## Information
+# Information
 - Date: 01-03-2024
 - Developers: Thomas, Tuyan, Peter
 - Product Owners: Katja, Gert-Jan
@@ -9,7 +8,7 @@
 - Speaker: Thomas
 - Note taker: Peter
 
-## Notes
+# Notes
 1.	Differientiate between pending tasks and completed tasks
 2.	Analists can check off task of all the departments.
 3.	We will supply the product owners with a demo version of our product before 14 march 2024.
@@ -18,7 +17,8 @@
 4.	We will be in contact with the product owners to schedule an appointment to visit their company and present our product.
 5.	The product owners will supply us with a list of example data and a list of better definitions of the roles & departments within this company.
 6.	Tuyan (front-end designer) asked the product owners about navigating: they prefer scrolling over clicking.
-## Example data & better role definitions
+
+# Example data & better role definitions
 The product owners supplied us with more example data & better role definitions.
 We will not share the example data in this project, we will try to keep this private.
 We can however share their role definitions.
