@@ -1,3 +1,12 @@
+- Design
+   - [[Project-Architecture]]
+   - [[Project-Conventions]]
+   - [[Project-Definitions]]
+   - [[Project-Flow]]
+   - [[Project-Scenarios]]
+   - [[Project-Specifications]]
+   - [[Project-Tech-Stack]]
+   - [[Project-Wireframes]]
 - Surveys
    - [[Client-Survey-1]]
 - Demos
