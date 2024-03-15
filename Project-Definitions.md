@@ -12,12 +12,6 @@ New deadline is calculated from execution date of current record.
 Task model (recurring) vs executed task (record) vs planned task (planned)
 executed task and planned task can be combined if needed
 
-
-# Code related
-
-
-***
-
 # Documentation related
 
 Global Task:<br>
