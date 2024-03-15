@@ -1,1 +1,3 @@
-- [[Client-Survey-1]]
+- Surveys
+   - [[Client-Survey-1]]
+   - [[Client-Survey-2]]
