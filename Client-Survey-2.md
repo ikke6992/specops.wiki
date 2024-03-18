@@ -49,5 +49,14 @@ During our meeting we discussed five other requirements:
 We did not discuss this requirements in detail yet. Can the product owners provide more clarifications of these requirements?
 We might not be able to implements all these requirements, due to time constraints. Which requirements have priority?
 
-# Any other questions or comments?
+Product owner: Notes after check of and version history are the most important requirements. Integrations are nice to haves. They understand that we might not be able to implement all these requirements. 
+Explanation per requirement:
+1. Notes after check off: for noting down observations.
+2. Email notifications: mail once per week with upcoming tasks per department.
+3. Excel import & export: export data to excel to be able to make backups.
+4. Calendar integration: can be combined with 2, more ways to see upcoming tasks.
+5. Version history of tasks: important for keeping proper records. Would like to have.
 
+
+# Any other questions or comments?
+No additional questions or comments.
