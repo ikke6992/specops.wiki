@@ -6,7 +6,7 @@
 - Duration: 15 minutes
 - Goal: Discuss progress + ask questions
 - Speaker: Peter
-- Transcriber: Thomas
+- Transcriptionist: Thomas
 
 # Notes
 1.	The client has requested to prioritize a confirmation window when completing a task. Currently there is no safeguard when mis-clicking the complete button.
