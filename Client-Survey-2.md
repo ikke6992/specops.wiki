@@ -8,11 +8,15 @@ This is done, we did this on 14 march.
 4. Navigating our application. The product owners prefer scrolling over clicking.
 Does the product owner agree with this summary?
 
+Answer: The product owners agree with this list. They do not have any comments.
+
 # Confirmation of project structure 2
 
 This project lasts until 22 march. We have now entered our final week.
 We might not be able to deliver a complete application. We are limited to our schedule.
 Is the product owner aware of these restrictions?
+
+Answer: The product owners again understands the project structure. They would like to use this software, but did not expect that we deliver a completed project. They also understand that we probably cannot provide maintenance after completion of the last project week. If the product owners choose to use this software, they will take responsibility for any further development.
 
 # Clarification of project definitions 2
 
@@ -25,6 +29,13 @@ How does this work for team managers?
 4. Can team mangers only edit & create tasks within their department, or also for other departments?
 
 Our thoughts: We think that an analyst should initially only see and be able to check off tasks that are relevant for them, otherwise the meaning of a department would be neglectable in this application. Same for team managers, they can only edit and add tasks within their own department. Users can see other tasks, but not by default. 
+
+Product owner:
+1. Every Analyst is member of the general department.
+2. Analysts can be member of multiple departments.
+3. Analyst can view tasks of their own departments, but also of other departments.
+4. Analyst should only check off tasks of their own department, however, it is not required that we restrict access. Analyst will handle this themselves.
+5. Team managers can view, check off, and edit/create tasks for all departments. They will probably only manage their own tasks in real life.
 
 # Clarification of additional requirements
 
