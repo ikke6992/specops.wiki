@@ -3,7 +3,7 @@
 - Developers: Peter, Thomas (Tuyan absent due to illness)
 - Product Owners: Katja, Gert-Jan
 - Teacher: Wubbo
-- Time: 15 minutes
+- Duration: 15 minutes
 - Goal: Discuss progress + ask questions
 - Speaker: Peter
 - Transcriber: Thomas
